@@ -1,0 +1,67 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files (secrets such as PEXELS_API_KEY; never commit)
+.env
+.env.*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
+
+# editors / local tooling
+.idea/
+
+# Pexels photo candidates (scripts/fetch-photos.ts); only the curated set in assets/photos is committed
+.photo-candidates/
+
+# Downloaded/generated audio sources for scripts/make-sounds.ts
+.sound-cache/
+
+# Skia web runtime for local web smoke tests (npx setup-skia-web public); not needed on native
+public/canvaskit.wasm
+
+# level generator cache (scripts/generate-levels.ts)
+.level-cache/
+
+# store screenshot scratch
+scripts/store/.raw-*/
+scripts/store/.paths.json
+
+# App Store Connect API keys: never commit
+*.p8

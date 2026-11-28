@@ -1,0 +1,18 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "./**/*.ts",
+    "../src/engine/**/*.ts",
+    "../src/levels/**/*.ts",
+    "../src/economy/**/*.ts",
+    "../src/photos/*.test.ts",
+    "../src/config/*.test.ts",
+    "../src/components/board/*.test.ts",
+    "../app.config.ts"
+  ]
+}
